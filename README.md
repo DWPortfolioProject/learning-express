@@ -49,6 +49,8 @@ This is version 1.4. Each ZIP is about 1.5 MB and has its own READ ME with full 
 - **School Chromebooks** may be locked so they cannot open downloaded files. A personal Chromebook works.
 - Nothing syncs between computers, or between the Windows and Chromebook editions.
 
-## Sharing
+## Sharing and licence
+
+**Free for non-commercial use only.** Learning Express is licensed under [CC BY-NC 4.0](LICENSE.md): you may use it and share it for free, but you may not sell it or use it commercially.
 
 You are welcome to pass this on to other families. Share this page or the original ZIP, not a folder you have already played from: a used Windows folder holds your children's names and answers.
